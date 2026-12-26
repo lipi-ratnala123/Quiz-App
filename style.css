@@ -1,0 +1,225 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+.quiz-container {
+    background-color: white;
+    width: 100%;
+    max-width: 550px;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 25px;
+}
+.quiz-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    color: #555;
+    font-weight: bold;
+}
+#timer {
+    background-color: #fff0e6;
+    color: #e65c00;
+    padding: 8px 12px;
+    border-radius: 8px;
+}
+#question {
+    font-size: 20px;
+    color: #333;
+    margin-bottom: 20px;
+}
+.answer-btn {
+    display: block;
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 12px;
+    background-color: #f2f2f2;
+    border: 2px solid transparent;
+    border-radius: 8px;
+    font-size: 16px;
+    text-align: left;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.answer-btn:hover {
+    background-color: #e0e7ff;
+    border-color: #667eea;
+}
+#feedback {
+    margin: 15px 0;
+    font-weight: bold;
+    text-align: center;
+}
+#next-btn {
+    display: block;
+    width: 100%;
+    padding: 13px;
+    background-color: #667eea;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+#next-btn:hover {
+    background-color: #4c5fd5;
+}
+@media (max-width: 480px) {
+    .quiz-container {
+        padding: 20px;
+      }
+     #question {
+        font-size: 18px;
+    }
+}
+.answer-btn.correct {
+    background-color: #28a745;
+    color: white;
+    border-color: #28a745;
+}
+.answer-btn.wrong {
+    background-color: #dc3545;
+    color: white;
+    border-color: #dc3545;
+}
+.answer-btn:disabled {
+    cursor: not-allowed;
+    opacity: 1;
+}
+#timer {
+    transition: color 0.3s ease;
+}
+#next-btn:not(:disabled):hover {
+    transform: scale(1.03);
+}
+.progress-container {
+    width: 100%;
+    height: 10px;
+    background-color: #e5e5e5;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    overflow: hidden;
+}
+#progress-bar {
+    width: 0%;
+    height: 100%;
+    background-color: #667eea;
+    border-radius: 10px;
+    transition: width 0.4s ease;
+}
+#result-container {
+    text-align: center;
+    padding: 20px 0;
+}
+.result-icon {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+#result-container h2 {
+    color: #333;
+    margin-bottom: 10px;
+}
+.result-subtitle {
+    color: #777;
+    margin-bottom: 25px;
+}
+.score-card {
+    background: #f0f2ff;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+.score-card p {
+    color: #555;
+    margin-bottom: 10px;
+}
+#final-score {
+    color: #667eea;
+    font-size: 42px;
+}
+#result-message {
+    font-size: 18px;
+    font-weight: bold;
+    color: #28a745;
+    margin-bottom: 25px;
+}
+#restart-btn {
+    width: 100%;
+    padding: 13px;
+    background: #667eea;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+#restart-btn:hover {
+    background: #4c5fd5;
+}
+
+/* Smooth Page Appearance */
+body {
+    transition: background 0.3s ease;
+}
+
+/* Quiz Card Animation */
+.quiz-container {
+    animation: fadeIn 0.6s ease-in-out;
+}
+
+/* Fade In Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+@media (max-width: 600px) {
+    body {
+        padding: 12px;
+    }
+    .quiz-container {
+        padding: 20px;
+        border-radius: 12px;
+    }
+    h1 {
+        font-size: 25px;
+    }
+    #question {
+        font-size: 18px;
+    }
+    .answer-btn {
+        font-size: 15px;
+        padding: 12px;
+    }
+    .quiz-header {
+        font-size: 13px;
+    }
+    #final-score {
+        font-size: 36px;
+    }
+}
+
